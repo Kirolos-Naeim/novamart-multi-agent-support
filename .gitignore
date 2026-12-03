@@ -25,3 +25,10 @@ __pycache__/
 # ─────────────────────────────────────────────
 payload.json
 response.json
+/build/
+/agentcore/.cache/
+/agentcore/.cli/
+/bedrock *
+/bedrock-agent *
+/bedrock-runtime *
+/torage": {
